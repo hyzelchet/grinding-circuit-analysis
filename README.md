@@ -1,3 +1,5 @@
+Grinding Circuit Analysis • Time-series process data project
+
 # Grinding Circuit Performance Analysis
 
 **Author:** Hyzel Lagat  
